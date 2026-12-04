@@ -5,10 +5,10 @@
 window.VIAGGIO = {
   sposi: 'Silvio & Lucia',
 
-  // ⚠️ SEGNAPOSTO: inserire i dati veri prima di stampare il QR code
-  iban: 'IT00 X000 0000 0000 0000 0000 000',
-  intestatario: 'Silvio … e Lucia …',
-  banca: '', // facoltativo, es. 'Banca XYZ'
+  // Dati del conto (verificati il 4/12/2026)
+  iban: 'IT50 F030 6970 7241 0000 0005 997',
+  intestatario: 'Lucia Holzner',
+  banca: 'Intesa Sanpaolo', // facoltativo
 
   // Le tappe sulla mappa (l'ordine è quello dei numeri). lat/lon = posizione vera;
   // pos = dove mettere il cerchio numerato nel disegno 1000×1150 (spostato in mare se le tappe sono vicine,
