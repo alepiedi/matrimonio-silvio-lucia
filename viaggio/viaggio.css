@@ -291,10 +291,6 @@ h1 { margin: 0; display: grid; justify-items: center; gap: .1em; }
 .trip-foot__thanks { margin: 0; font-family: var(--f-script); font-size: clamp(2.2rem, 1.6rem + 2.4vw, 3.2rem); color: var(--accent-deep); line-height: 1.2; }
 .trip-foot__names { margin: .2em 0 1.2em; font-family: var(--f-display); font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); }
 .trip-foot__names i { font-family: var(--f-script); font-style: normal; color: var(--red); }
-.trip-foot__back {
-  font-family: var(--f-type); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase;
-  color: var(--accent-deep); text-underline-offset: 4px;
-}
 
 .toast {
   position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px));
