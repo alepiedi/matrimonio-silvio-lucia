@@ -855,7 +855,7 @@
      Comparse allo scroll
      ------------------------------------------------------------------ */
   function reveals() {
-    const targets = [...$$('.section-head, .ticket, .ticket-link, .letter, .cd, .finale__names')];
+    const targets = [...$$('.section-head, .ticket, .letter, .cd, .finale__names')];
     targets.forEach((el) => el.classList.add('reveal'));
     const io = new IntersectionObserver((entries) => entries.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
